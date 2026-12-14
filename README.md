@@ -1,4 +1,4 @@
-# Hormone Use and Cancer Risk: A Computational Analysis of NHANES 1999-2016
+# Hormone Use and Cancer: A Computational Analysis of NHANES 1999-2016
 
 BIO 362 Final Project - Relle Cook and Samantha John\
 December 13th, 2026
