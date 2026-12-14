@@ -1,6 +1,6 @@
 # Hormone Use and Cancer Risk: A Computational Analysis of NHANES 1999-2016
 
-BIO 362 Final Project - Relle Cook and Samantha John
+BIO 362 Final Project - Relle Cook and Samantha John\
 December 13th, 2026
 
 
@@ -23,6 +23,10 @@ The National Health and Nutrition Examination Survey (NHANES), conducted by the 
 The data was acquired through the `nhanesA` R package.
 
 We chose the years 1999-2016 because it was the longest contiguous stretch of cycles that asked questions we felt were relevant but still comparable between one another. We ended up using questions from the Medical Conditions Questionnaire (for cancer data), Reproductive Health Questionnaire (for hormone treatment usage), and the demographics (DEMO, for age and survey weights) information for each of these cycles. 
+
+Only participant ID (SEQN) and relevant cancer status and horomone usage questions were kept in each of the data sets. The columns were then binarized by usage status, joined by participant ID and cycle, and filtered to drop individuals with missing (NA) cancer and hormone usage information. 
+
+The demographic information that we needed, age and survey weighting, was added to the complete joined cancer/hormone usage data (no dropped NA values) in order to run regressions in the later parts of our analysis.
 
 ## Methods Summary
 
