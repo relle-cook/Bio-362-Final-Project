@@ -89,8 +89,9 @@ run_notebook = function(notebook_name) {
     print(paste0("Finished Running: ", notebook_name))
 }
 
-# loop over the list of notebooks
+# loop over the list of notebooks, run each notebook
 
+Sys.setenv(PYTHONWARNINGS = "ignore:Proactor event loop:RuntimeWarning")
 for (notebook in notebook_order){
     run_notebook(notebook)
 }
