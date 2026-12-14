@@ -24,6 +24,10 @@ The data was acquired through the `nhanesA` R package.
 
 We chose the years 1999-2016 because it was the longest contiguous stretch of cycles that asked questions we felt were relevant but still comparable between one another. We ended up using questions from the Medical Conditions Questionnaire (for cancer data), Reproductive Health Questionnaire (for hormone treatment usage), and the demographics (DEMO, for age and survey weights) information for each of these cycles. 
 
+Only participant ID (SEQN) and relevant cancer status and horomone usage questions were kept in each of the data sets. The columns were then binarized by usage status, joined by participant ID and cycle, and filtered to drop individuals with missing (NA) cancer and hormone usage information. 
+
+The demographic information that we needed, age and survey weighting, was added to the complete joined cancer/hormone usage data (no dropped NA values) in order to run regressions in the later parts of our analysis.
+
 ## Methods Summary
 
 Initially, we performed a categorical association analysis to determine if there was an association between any of the hormone events and hormone related cancers. We calculated expected counts for each of the categories, determined that many were less than 5, and accordingly chose to do a Fisher's exact test rather than a chi-squared test.
